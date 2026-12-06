@@ -56,14 +56,14 @@ nav {
     transition: color 0.2s ease;
 }
 
-.nav-links a:hoover, 
+.nav-links a:hover, 
 .nav-links a :active {
     color: #0f172a;
 }
 
 .hero-section {
     max-width: 1200px;
-    margin: 0;
+    margin: 0 auto;
     padding: 6rem 2rem;
     display: flex;
     align-items: center;
